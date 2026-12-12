@@ -1,0 +1,7 @@
+private/
+upload/
+*.zip
+*.fit
+*.csv
+*.p
+__pycache__/
