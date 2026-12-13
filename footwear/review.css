@@ -1,0 +1,19 @@
+[hidden]{display:none!important}
+#runner h2{max-width:17em}
+.switch{margin:24px 0 12px}
+.switch button[aria-pressed=true]{background:var(--pink);border-color:var(--pink)}
+#explore{max-width:1000px;margin:auto}
+#explore figure{margin-top:18px}
+#experiment{border-top:5px solid #c65f22}
+#experiment small{color:#953e11}
+.graph{overflow-x:auto}
+.graph svg{min-width:510px}
+#readout{padding:16px;background:#faf9f5;border-left:3px solid var(--pink);margin:18px 0}
+#experiment label{display:inline-block;margin:6px}
+#experiment input{width:auto}
+#story{font:italic clamp(23px,2.6vw,38px)/1.2 Georgia}
+#explore p{max-width:44em}
+#explore button{font-size:15px}
+#mini{display:flex;gap:12px;flex-wrap:wrap}
+#mini p{flex:1;min-width:210px;border-top:1px solid #ccc;padding-top:13px}
+@media(max-width:600px){#explore table{font-size:12px}#explore td,#explore th{padding:5px 2px}.graph:after{content:'Swipe across for all values →';font-size:12px;color:#626258}}

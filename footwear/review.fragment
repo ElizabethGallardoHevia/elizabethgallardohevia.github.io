@@ -1,0 +1,36 @@
+<div id="explore">
+<p id="story">I know how fast I ran. I don’t know which shoes I wore. To connect those two observations, I need a new experiment.</p>
+<div class="switch"><button id="history">Over the years</button><button id="pairsView">Across my shoes</button></div>
+<div id="past">
+<small>Recorded runs · January 2025 – December 10, 2026</small>
+<div id="mini"><p><b>2025</b><br>2,493 miles · 398 hours</p><p><b>2026 through Dec 10</b><br>2,688 miles · 411 hours</p></div>
+<div class="switch" id="histTabs"><button>Best speed</button><button>Comparable heart rate</button><button>Late-run slowdown</button></div>
+<figure id="speed"><figcaption>03 &nbsp; / &nbsp; COROS · Best recorded sustained speeds</figcaption>
+<div class="big">Faster at seven of eight distances.</div>
+<p>My best recorded 10 km improved from 13.77 to 14.14 km/h. My fastest mile was slightly slower. At ultra distances, one long day can determine several points on the curve.</p>
+<div class="graph" id="profile"></div>
+<label>Inspect distance <select id="distance"></select></label>
+<div id="readout" aria-live="polite"></div>
+<div class="muted">Lines connect distance categories. Points are the fastest segments within activities, including elapsed stops. These are watch records, not certified race results.</div>
+<details><summary>Data and selection rules</summary><table id="annual"></table>
+<p>Annual totals use the same all-run criteria as the heart-rate view, rounded separately. For speed I kept GPS samples with distance and time, excluding tagged indoor sessions. I excluded non-increasing timestamps, distance reversals and jumps above 10 m/s. For each sampled start I found the first target crossing by linear interpolation. Gaps can distort crossing times. Counts are eligible recordings reaching each distance. Multiple distances may come from one run. Terrain, weather, GPS accuracy, race opportunities and training intent differ. Seven running files in 2024 gave too little coverage.</p></details></figure>
+<div id="heart" hidden>HEART</div>
+<figure id="late" hidden><figcaption>03 &nbsp; / &nbsp; COROS · Exploratory pacing comparison</figcaption>
+<div class="big">I slowed more in the small 2026 sample.</div>
+<p>On runs lasting 90–150 minutes, I compared minutes 15–35 with minutes 65–85. Positive values mean I ran slower later. The line spans the middle half of runs and the dot marks the median.</p>
+<div class="graph" id="fade"></div>
+<p>Median slowdown was 3.3% across 12 runs in 2025 and 12.3% across six in 2026. This sample is too small and varied to conclude that my fatigue resistance changed.</p>
+<details><summary>Why this measures pacing</summary><p>Slowdown = 100 × (1 − late speed / early speed). Same GPS screening as best speed, with first sample within 10 seconds, duration to last GPS record, gaps ≤15 seconds in each window and at least 2 km per window. A stricter whole-run 10-second gap limit left only one run per year. Planned workouts, hills, heat and stops can change pacing. A future heart-rate comparison could use 100 × [1 − (speed/HR)late / (speed/HR)early] during steady efforts.</p></details></figure>
+</div>
+<div id="future" hidden><small>Proposed experiment · No measured shoe results</small>
+<p>My eight pairs are still available to test. I’d compare them now, starting with the four Nimbus 25s and three Nimbus 26s separately. The single Cumulus needs a matched reference.</p>
+<figure id="experiment"><figcaption><small>Synthetic demonstration · all shoe grades and test values invented</small></figcaption>
+<div id="options"><button>A · Speed</button><button>B · Foam</button><button>C · System</button><button>D · All three</button></div>
+<div class="big" id="question"></div><div id="key"></div><div class="graph" id="shoegraph"></div>
+<label>Inspect pair <select id="pick"></select></label><p id="inspect" aria-live="polite"></p>
+<p id="method"></p><p id="caution" class="muted"></p></figure>
+<details open><summary>How I’d run the experiment</summary>
+<p>Photograph each outsole and grade six regions per foot against the original tread. The demonstration averages all 12 grades equally and rescales 0–3 to 0–100. This ordinal index is a visual summary. It cannot measure rubber volume lost.</p>
+<p>On the Instron, standardize contact location, load range, cycling rate, temperature and preconditioning. Estimate stiffness from the same force–displacement interval and energy return from the unloading and loading areas. Test both shoes. Use matched unworn references for each model.</p>
+<p>Randomize pair order across repeated treadmill sessions. Keep incline, warmup, socks, target pulse, room conditions and recovery comparable. Record steady speed and perceived effort. Report repeat variability and define a meaningful difference before comparing pairs. A flat scatterplot alone cannot establish equivalence.</p>
+<p>For the coupled model, synchronize ground reaction force with body and shoe displacement. Measure joint motion separately to investigate compensation. Pressure insoles can add regional information but cannot identify leg stiffness alone.</p></details></div></div>
