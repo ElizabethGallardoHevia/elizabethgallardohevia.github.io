@@ -1,0 +1,383 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the acceptable 300 miles | Ely — Ultrarunning</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#faf9f5;color:#181916;font:17px/1.55 Arial,sans-serif;--pink:#bf1757}a{color:inherit;text-decoration:none}a:hover,summary:hover,span,small{color:var(--pink)}header,footer,nav{display:flex;align-items:center;justify-content:space-between}header,footer{padding:1.25rem 5vw;font-size:14px}nav{gap:2rem}.brand{font:bold 26px Arial;letter-spacing:-2px}img{display:block;width:100%;height:auto}section{padding:8vw 5vw}.hero,#athlete,.end{display:grid;align-items:center}.hero{grid-template-columns:38% 62%;padding:0 0 0 5vw}.hero div{padding-right:3vw}small,summary,.tag{font:bold 11px/1.4 Arial;letter-spacing:.13em;text-transform:uppercase}h1,h2,h3,h4{line-height:.97;letter-spacing:-.063em;margin:24px 0;font-weight:600}h1{font-size:7.55vw}h2{font-size:clamp(46px,6vw,110px)}i{font-family:Georgia,serif;font-weight:400;letter-spacing:-.06em}p{max-width:37em;margin:1em 0 0}.hero p{max-width:21em;font-size:clamp(17px,1.45vw,25px)}#athlete{grid-template-columns:54% 36%;gap:10%}.pair{display:flex;gap:4%;align-items:flex-start}.pair img{width:48%;aspect-ratio:3/4;object-fit:cover}.pair img+img{margin-top:19%}#lab{background:white}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4vw;margin:5vw 0}h3{font:italic 3vw Georgia;letter-spacing:-.05em;border-top:1px solid;padding-top:20px}h4{font-size:clamp(25px,2.1vw,46px);line-height:1.07;letter-spacing:-.04em;min-height:3.25em}article p,details p{font-size:16px;color:#41423e}article img{background:#faf9f5}article{margin-bottom:2rem}summary{cursor:pointer;padding:18px 0;border-top:1px solid #bbb;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right;font-size:17px;line-height:1}details[open]>summary:after{content:'−'}.methods p{max-width:70ch}.end{grid-template-columns:35% 1fr;gap:10%;padding:5vw 15vw}.end img{aspect-ratio:4/5;object-fit:cover;object-position:center 20%}footer{border-top:1px solid #ccc}
+@media(max-width:800px){section{padding:65px 6vw}.hero,#athlete,.grid,.end{display:block}.hero{padding:0}.hero div{padding:28px 6vw}.hero img{width:100%}h1{font-size:14vw;margin:12px 0}h1 br:first-child{display:block}h1 br:first-child:after{content:' '}h1{max-width:95%}.pair,.end img{margin-bottom:36px}.grid{margin-top:45px}.grid>div{margin-bottom:55px}h3{font-size:38px}h4{min-height:0;font-size:30px}article img{max-width:480px}.end{padding:9vw}footer{font-size:12px}nav{gap:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{flex-wrap:wrap;gap:10px} #runner details{overflow-x:auto} #runner figure{min-width:0} @media(max-width:600px){header{font-size:13px} h2{font-size:10vw} h3{font-size:8vw} .graph{max-width:100%}}nav [aria-current]{text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:6px}</style>
+<style>
+main{max-width:1510px;margin:auto}section{padding:6vw 6%;border-top:1px solid #ccc}h2{font-size:clamp(39px,5vw,78px);max-width:19em}
+.split{display:grid;grid-template-columns:1fr 1.15fr;gap:5%;align-items:center}
+#cover{background:#e9e6de;overflow:hidden}svg{display:block;width:100%;font-family:Arial}
+figure{background:white;margin:38px 0 20px;padding:3vw}figcaption,.muted,details{font-size:15px;color:#494945}figcaption{margin-bottom:25px}
+button,select{background:white;color:inherit;border:1px solid #aaa;padding:11px 15px;border-radius:30px;font:inherit;cursor:pointer;margin:3px}
+button[aria-pressed=true]{background:#191916;color:white;border-color:#191916}input{width:100%;accent-color:var(--pink)}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;padding:7px;border-bottom:1px solid #ddd}
+td b{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:6px}
+#feet{display:flex;justify-content:center;gap:4%;text-align:center}#feet>div{width:43%;max-width:178px}
+p a,details a{border-bottom:1px solid var(--pink)}details{margin-top:24px;padding:18px 0;border-top:1px solid #ccc}
+.big{font:italic clamp(28px,3vw,55px) Georgia;margin:20px 0}
+#controls{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:25px}
+#rig{max-width:260px;margin:auto}.stats{display:flex;flex-wrap:wrap;gap:26px;margin:30px 0}.stats b{display:block;font:italic 32px Georgia}
+#series{background:#181916;color:white}#series small{color:#ff90b8}
+@media(max-width:760px){.split{display:block}.split>div+div{margin-top:24px}figure{margin:24px -4%;padding:18px 3%}#rig{max-width:175px}#controls{grid-template-columns:1fr}nav{gap:12px}section{padding:44px 6%}#feet>div{max-width:126px}button{font-size:14px}}
+[hidden]{display:none!important}
+#runner h2{max-width:17em}
+.switch{margin:24px 0 12px}
+.switch button[aria-pressed=true]{background:var(--pink);border-color:var(--pink)}
+#explore{max-width:1000px;margin:auto}
+#explore figure{margin-top:18px}
+#experiment{border-top:5px solid #c65f22}
+#experiment small{color:#953e11}
+.graph{overflow-x:auto}
+.graph svg{min-width:510px}
+#readout{padding:16px;background:#faf9f5;border-left:3px solid var(--pink);margin:18px 0}
+#experiment label{display:inline-block;margin:6px}
+#experiment input{width:auto}
+#story{font:italic clamp(23px,2.6vw,38px)/1.2 Georgia}
+#explore p{max-width:44em}
+#explore button{font-size:15px}
+#mini{display:flex;gap:12px;flex-wrap:wrap}
+#mini p{flex:1;min-width:210px;border-top:1px solid #ccc;padding-top:13px}
+@media(max-width:600px){#explore table{font-size:12px}#explore td,#explore th{padding:5px 2px}.graph:after{content:'Swipe across for all values →';font-size:12px;color:#626258}}
+header{flex-wrap:wrap;gap:10px} #runner details{overflow-x:auto} #runner figure{min-width:0} @media(max-width:600px){header{font-size:13px} h2{font-size:10vw} h3{font-size:8vw} .graph{max-width:100%}}nav [aria-current]{text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:6px}</style>
+<body id="top"><header><a class="brand" href="index.html">EGH<span>.</span></a><nav><a href="index.html" aria-current="page">Ultrarunning</a><a href="research.html">Research</a></nav></header><style>
+.short{max-width:1000px;padding:24px 5vw 38px;margin:auto}
+.short h1{font-size:clamp(48px,5.6vw,75px);max-width:12em;line-height:1}
+.short h2{font:italic clamp(28px,3vw,40px)/1.1 Georgia;letter-spacing:-.04em}
+.short figure{padding:18px;margin:18px 0}
+.short p{max-width:43em}.short button{font-size:14px;padding:8px 13px}
+#switcher{margin-top:20px}#feet>div{max-width:113px}
+.inputs{display:flex;flex-wrap:wrap;gap:14px;margin:14px 0;font-size:14px}
+.inputs input,.inputs select{width:100px;padding:7px;border:1px solid #aaa;border-radius:6px;font:inherit}
+.inputs select{width:113px}
+.mrow{display:grid;grid-template-columns:58px 1fr 48px 48px;align-items:center;gap:4px;height:32px;font:13px Arial;text-align:right}
+.mrow>div{position:relative;height:100%;margin:0 6px}.mrow b,.mrow i,.mrow em{position:absolute;display:block}
+.mrow b{background:#87bbb2;height:5px;top:14px;border-radius:6px}
+.mrow i{background:#ba1952;width:10px;height:10px;border-radius:50%;top:11px;transform:translateX(-50%)}
+.mrow em{height:100%;border-left:1px dashed #444}
+@media(max-width:600px){.short figure{padding:10px;margin:16px -3%}.short .split{display:block}.short button{padding:8px}.short .mrow{font-size:12px}}
+</style><main class="short"><small>01 / Footwear</small><h1>Beyond the acceptable<br><i>300 miles.</i></h1>
+<p>Some of my shoes date back to 2023. I still run in them. How much can the rubber tell me about the miles I’ve put in?</p>
+<div id="switcher"><button>Mileage</button><button>Wear atlas</button><button>Physics</button><button>Performance</button></div>
+<div class="panelview"><h2>Can I estimate the miles on my shoes?</h2>
+<p>Eight pairs share a pool of miles. I know roughly how far I ran, but I didn’t log which pair I wore. Try a total and see how the miles might split.</p>
+<figure><small>Illustration only · simulated wear and mileage</small>
+<div class="inputs"><label>Example total (mi) <input id="pool" type="number" min="1" max="50000" value="2400"></label>
+<label>Wear as a clue <select id="weight"><option value="0">Ignore</option><option selected value="1">Moderate</option><option value="2">Strong</option></select></label></div>
+<div id="mchart"></div><p class="muted">Dots show median miles. Lines span the middle 80% of simulations. The dashed mark is 300 miles. The last column shows how often each pair passed it.</p></figure>
+<p class="muted">2,400 miles is an example, eight pairs × 300. Real estimates need a confirmed total and a way to calibrate wear across shoe models.</p></div>
+<div class="panelview" hidden><h2>Where does the rubber wear away?</h2><figure><figcaption id="label"></figcaption><div id="pairs"></div><div class="split"><div><p><button id="plain">Base</button><button id="map">Wear map</button></p><div id="feet"></div></div>
+<div><div class="big" id="model"></div><div class="muted" id="meta"></div><table id="regions"></table><p id="difference"></p><p class="muted">0 intact · 1 scuffed · 2 tread loss · 3 severe loss · — unknown. Medial faces the other shoe. Compare against the original tread design.</p></div></div></figure></div>
+<div class="panelview" hidden><h2>What if the shoe softens?</h2><p>Halving shoe stiffness changes the combined stiffness by only 9.1% in this example. The softer leg already takes up most of the compression.</p><figure><figcaption>02   /   Elastic model · illustrative inputs · damping shown in grey and excluded from calculations</figcaption>
+<div class="split"><div id="rig"></div><div><small>Effective stiffness</small><div aria-live="polite" class="big" id="answer"></div><div id="curve"></div><div class="muted">Pink shows the selected leg. Grey curves show fixed leg stiffnesses. The open circle marks the reference shoe.</div></div></div>
+<div id="controls"><label>Shoe   <strong id="sv"></strong><input id="shoe" max="360" min="30" type="range"/></label><label>Biological leg   <strong id="lv"></strong><input id="leg" max="40" min="5" type="range"/></label></div>
+<button id="reset">Reset example</button><p id="delta"></p></figure></div>
+<div class="panelview" hidden><h2>Has my running changed?</h2><div id="explore"><div class="switch"><button id="history">Over the years</button><button id="pairsView">Across my shoes</button></div><div id="past">
+<small>Recorded runs · January 2025 – December 10, 2026</small>
+
+<div class="switch" id="histTabs"><button>Best speed</button><button>Comparable heart rate</button><button>Late-run slowdown</button></div>
+<figure id="speed"><figcaption>03   /   COROS · Best recorded sustained speeds</figcaption>
+<div class="big">Faster at seven of eight distances in 2026.</div>
+
+<div class="graph" id="profile"></div>
+<label>Inspect distance <select id="distance"></select></label>
+<div aria-live="polite" id="readout"></div>
+<div class="muted">Best recorded segments. Only one 2026 run reached 50 km. I can’t link these results to individual shoes.</div>
+</figure>
+<div hidden="" id="heart">
+<figure><figcaption id="caption"></figcaption><div id="trend"></div>
+<div class="muted">Dots show quarterly medians. Bars contain the middle 50% of run speeds. Counts below each quarter are runs. The final quarter ends December 10.</div>
+
+</figure>
+
+
+
+</div>
+<figure hidden="" id="late"><figcaption>03   /   COROS · Exploratory pacing comparison</figcaption>
+<div class="big">I slowed more in the small 2026 sample.</div>
+
+<div class="graph" id="fade"></div>
+
+</figure>
+</div><div hidden="" id="future"><small>Proposed experiment · No measured shoe results</small>
+<p>My eight pairs are still available to test. I’d compare them now, starting with the four Nimbus 25s and three Nimbus 26s separately. The single Cumulus needs a matched reference.</p>
+<figure id="experiment"><figcaption><small>Synthetic demonstration · all shoe grades and test values invented</small></figcaption>
+<div id="options"><button>A · Speed</button><button>B · Foam</button><button>C · System</button><button>D · All three</button></div>
+<div class="big" id="question"></div><div id="key"></div><div class="graph" id="shoegraph"></div>
+<label>Inspect pair <select id="pick"></select></label><p aria-live="polite" id="inspect"></p>
+<p id="method"></p><p class="muted" id="caution"></p></figure>
+</div></div></div><div hidden id="cover"></div><div hidden id="stats"></div><table hidden id="values"></table><table hidden id="annual"></table></main><footer style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-block:22px;font-size:14px"><div><a href="index.html#lab">← All field notes</a></div><div style="display:flex;gap:16px;flex-wrap:wrap"><a href="mailto:egallardohevia@gmail.com">egallardohevia@gmail.com</a><a href="https://www.linkedin.com/in/elizabeth-gallardo-hevia/" rel="noopener noreferrer" style="font-weight:600;color:#a41034" target="_blank">LinkedIn</a><a href="#top">Back to top ↑</a></div></footer><script>const [cfg,inventory,wear,data]=[{"mode": "demo", "reference": 180, "leg": 20, "shoe": 90}, {"N25-01": {"model": "ASICS GEL-Nimbus 25", "year": null, "active": null}, "N25-02": {"model": "ASICS GEL-Nimbus 25", "year": null, "active": null}, "N25-03": {"model": "ASICS GEL-Nimbus 25", "year": null, "active": null}, "N25-04": {"model": "ASICS GEL-Nimbus 25", "year": null, "active": null}, "N26-01": {"model": "ASICS GEL-Nimbus 26", "year": null, "active": null}, "N26-02": {"model": "ASICS GEL-Nimbus 26", "year": null, "active": null}, "N26-03": {"model": "ASICS GEL-Nimbus 26", "year": null, "active": null}, "C26-01": {"model": "ASICS GEL-Cumulus 26", "year": null, "active": null}}, {"N25-01": [[0, 1, 1, 2, 1, 3], [0, 0, 0, 2, 2, 0]], "N25-02": [[3, 2, 0, 1, 0, 3], [1, 2, 1, 3, 0, 2]], "N25-03": [[0, 0, 0, 1, 3, 0], [3, 0, 0, 2, 1, 1]], "N25-04": [[3, 2, 3, 1, 2, 0], [0, 2, 1, 2, 2, 0]], "N26-01": [[1, 3, 2, 3, 0, 3], [0, 1, 3, 1, 0, 0]], "N26-02": [[1, 2, 0, 2, 1, 3], [0, 1, 0, 3, 0, 2]], "N26-03": [[2, 3, 3, 1, 2, 1], [1, 3, 3, 2, 1, 1]], "C26-01": [[2, 2, 1, 1, 0, 3], [0, 0, 0, 1, 2, 3]]}, {"band": 150, "runs": 626, "miles": 5182, "hours": 809, "long": 7, "quarters": [["2025 Q1", 18, 11.59, 11.95, 12.42], ["2025 Q2", 12, 11.76, 12.17, 12.52], ["2025 Q3", 15, 11.41, 11.94, 12.71], ["2025 Q4", 8, 11.73, 12.33, 13.0], ["2026 Q1", 15, 11.59, 11.93, 12.38], ["2026 Q2", 6, 11.99, 12.64, 12.98], ["2026 Q3", 9, 11.16, 11.57, 12.43], ["2026 Q4", 15, 11.92, 12.4, 12.82]]}];
+const $=id=>document.getElementById(id), set=(id,html)=>$(id).innerHTML=html
+const pink='#bf1757', ink='#181916', gray='#878780'
+const svg=(w,h,body,title)=>`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${title}">${body}</svg>`
+const line=(x,y,u,v,c='#deded9',s=1)=>`<path d="M${x} ${y}L${u} ${v}" stroke="${c}" stroke-width="${s}"/>`
+const txt=(x,y,t,size=14,c=ink,a='middle')=>`<text x="${x}" y="${y}" font-size="${size}" fill="${c}" text-anchor="${a}">${t}</text>`
+const dot=(x,y,r,c,stroke=c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" stroke="${stroke}" stroke-width="2"/>`
+const colors=['#e3e5da','#ffcd80','#ee794d','#a41351']
+const zones=['Toe','Lateral forefoot','Medial forefoot','Midfoot','Lateral heel','Medial heel']
+const outline='M66 4 C95 7 99 56 92 95 S75 137 84 174 Q97 250 50 246 C5 242 23 188 17 146 C8 103 -4 69 14 36 Q36 0 66 4Z'
+function sole(id,right,g,base='#343834'){
+ let pads=''
+ for(let i=0;i<16;i++)for(let j=0;j<4;j++){
+  const region=i<3?0:i<8?1+(j>=2):i<11?3:4+(j>=2)
+  pads+=`<rect x="${j*25+2}" y="${i*15+5}" width="22" height="12" rx="4" fill="${g?colors[g[region]]:base}" transform="rotate(${j<2?-10:10} ${j*25+13} ${i*15+11})"/>`
+ }
+ return `<g transform="${right?'translate(100 0) scale(-1 1)':''}"><clipPath id="${id}"><path d="${outline}"/></clipPath><path d="${outline}" fill="#f7f5ee" stroke="#bbb"/><g clip-path="url(#${id})">${pads}<path d="M49 25Q63 80 44 150T50 228" fill="none" stroke="#faf9f5" stroke-width="5"/></g></g>`
+}
+let hero=''
+for(let i=0;i<16;i++)hero+=`<g transform="translate(${i%8*111} ${Math.floor(i/8)*284})">${sole('h'+i,i%2,null,['#303737','#576d66',pink,'#383435','#985035','#263232','#798684','#342f33'][i>>1])}</g>`
+set('cover',svg(700,670,`<g transform="translate(-145 140) rotate(-14)">${hero}</g>`,'Illustration of eight pairs of shoes'))
+const demo=cfg.mode==='demo'
+let current=Object.keys(inventory)[0],mapped=true
+function atlas(){
+ const pair=inventory[current], sides=wear[current], vals=sides.map(x=>demo?x:x?.grades||Array(6).fill(null))
+ set('label','01 &nbsp; / &nbsp; '+(demo?'SYNTHETIC DEMO · schematic soles and invented grades · no photographs yet':'Photographs · manually graded regions'))
+ $('plain').textContent=demo?'Schematic':'Photo'
+ for(const b of $('pairs').children)b.setAttribute('aria-pressed',b.textContent===current)
+ $('map').setAttribute('aria-pressed',mapped);$('plain').setAttribute('aria-pressed',!mapped)
+ set('model',pair.model);set('meta',current+' · Acquired '+(pair.year??'—')+' · Rotation '+(pair.active==null?'unconfirmed':pair.active?'yes':'no'))
+ set('feet',sides.map((x,i)=>{
+ let body=demo?sole('f'+i,i,mapped?x:null):x?`<image width="100" height="250" href="data:image/webp;base64,${x.image}"/>`:''
+ if(!demo&&x&&mapped)body+= [[50,25],[26,83],[74,83],[50,143],[35,208],[65,208]].map(([u,v],j)=>x.grades[j]==null?'':dot(i?100-u:u,v,8,colors[x.grades[j]],'white')).join('')
+ return '<div>'+svg(100,250,body,'Outsole, regional values in table')+(i?'Right':'Left')+(x?'':' unavailable')+'</div>'
+ }).join(''))
+ set('regions','<tr><th>Region</th><th>L</th><th>R</th></tr>'+zones.map((z,j)=>'<tr><td>'+z+'</td>'+vals.map(a=>'<td><b style="background:'+colors[a[j]]+'"></b>'+(a[j]??'—')+'</td>').join('')+'</tr>').join(''))
+ let dif=zones.map((z,j)=>vals.every(a=>a[j]!=null)?Math.abs(vals[0][j]-vals[1][j]):-1),m=Math.max(...dif)
+ set('difference',(demo?'Demo · ':'')+(m<0?'No comparable regions':m===0?'All comparable grades match':'Largest grade gap ('+m+') in '+zones.filter((z,j)=>dif[j]===m).join(', ').toLowerCase()))
+}
+for(let k in inventory){let b=document.createElement('button');b.textContent=k;b.onclick=()=>{current=k;atlas()};$('pairs').append(b)}
+$('map').onclick=()=>{mapped=true;atlas()};$('plain').onclick=()=>{mapped=false;atlas()};atlas()
+const effective=(L,K)=>L*K/(L+K),pct=x=>(x>0?'+':'')+x.toFixed(1)+'%'
+function model(){
+ let L=+$('leg').value,K=+$('shoe').value,R=cfg.reference,k=effective(L,K),ref=effective(L,R),S=L/(L+K)
+ set('sv',K+' kN/m');set('lv',L+' kN/m');set('answer',k.toFixed(2)+' kN/m')
+ set('delta','Against '+R+' kN/m at this leg setting, the shoe changes by <strong>'+pct(100*(K/R-1))+'</strong> and the system by <strong>'+pct(100*(k/ref-1))+'</strong> from '+ref.toFixed(2)+' kN/m. Local sensitivity S = '+S.toFixed(3)+'.')
+ let x=v=>40+v,y=v=>230-v*5,p=''
+ for(let n=0;n<=40;n+=10)p+=line(40,y(n),400,y(n))+txt(28,y(n)+5,n)
+ for(let n=0;n<=360;n+=90)p+=txt(x(n),250,n)
+ for(let a of [10,20,30,40,L]){
+ let pts=Array.from({length:181},(_,i)=>x(2*i)+','+y(effective(a,2*i)))
+ p+='<polyline fill="none" stroke="'+(a===L?pink:'#bbb')+'" stroke-width="'+(a===L?3:1.4)+'" points="'+pts.join(' ')+'"/>'
+ }
+ for(let a of [10,20,30,40])p+=txt(420,y(effective(a,360))+4,a)
+ set('curve',svg(442,286,p+txt(40,16,'System (kN/m)',14,ink,'start')+txt(220,278,'Shoe stiffness (kN/m)')+dot(x(R),y(ref),6,'white',ink)+dot(x(K),y(k),5,pink),'Effective stiffness by shoe stiffness'))
+ let joint=254-800/K,top=joint-146+130/L
+ function spring(a,b,name,c){
+ let d='M60 '+a
+ for(let j=1;j<12;j++)d+=' L'+(60+(j%2?10:-10))+' '+(a+(b-a)*j/12)
+ let mid=(a+b)/2
+ return line(36,b,135,b,ink,2)+`<path d="${d} L60 ${b}" fill="none" stroke="${c}" stroke-width="2"/><path d="M108 ${a}V${mid}m-9 0h18m-20 -9v22h22v-22m-11 22V${b}" fill="none" stroke="${gray}" stroke-width="2"/>`+txt(148,mid,name,15,c,'start')
+ }
+ set('rig',svg(245,360,`<rect x="36" y="${top-49}" width="99" height="49" rx="8" fill="${ink}"/>`+txt(85,top-19,'Mass m',16,'white')+spring(top,joint,'Leg '+L,ink)+spring(joint,329,'Shoe '+K,pink)+txt(86,350,'Rigid ground')+txt(150,30,'kN/m'), 'Series leg and shoe with parallel dampers, schematic only'))
+}
+$('shoe').oninput=$('leg').oninput=model
+$('reset').onclick=()=>{$('shoe').value=cfg.shoe;$('leg').value=cfg.leg;model()};$('reset').click()
+function trend(){
+ const q=data.quarters,w=Math.max(320,$('trend').clientWidth),dx=(w-44)/q.length,y=v=>260-(v-11)*100
+ let p=txt(8,18,'Speed (km/h)',14,ink,'start')
+ for(let v=11;v<=13.5;v+=.5)p+=line(39,y(v),w,y(v))+txt(32,y(v)+4,v,12,ink,'end')
+ let path=''
+ q.forEach(([date,n,l,m,h],i)=>{
+ let x=44+(i+.5)*dx
+ path+=(i?'L':'M')+x+' '+y(m)
+ p+=line(x,y(l),x,y(h),'#e3a1ba',Math.min(14,dx*.35))+dot(x,y(m),4,pink)+txt(x,282,date.slice(-2),13)+txt(x,304,n,13)
+ if(i%4===1)p+=txt(x+dx/2,331,date.slice(0,4),15)
+ if(i===4)p+=line(x-dx/2,24,x-dx/2,335,gray)
+ })
+ set('trend',svg(w,345,p+txt(22,304,'n')+'<path d="'+path+'" fill="none" stroke="'+pink+'" stroke-width="2"/>','Quarterly speed and interquartile ranges, data table below'))
+}
+set('caption','03 &nbsp; / &nbsp; COROS observations · '+data.band+'–'+(data.band+9)+' bpm · '+data.quarters.reduce((n,a)=>n+a[1],0)+' runs')
+set('values','<tr><th>Quarter</th><th>n</th><th>P25</th><th>Median</th><th>P75</th></tr>'+data.quarters.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join(''))
+set('stats',[[data.runs,'runs'],[data.miles.toLocaleString('en-US'),'miles'],[data.hours,'timer hours'],[data.long,'runs >42.195 km'],[2023,'oldest pairs'],[0,'reported injuries']].map(([n,l])=>'<div><b>'+n+'</b>'+l+'</div>').join(''))
+trend();window.addEventListener('resize',trend)
+const years={
+  "2025": {
+    "miles": 2493,
+    "hours": 398,
+    "best": [
+      [
+        16.19,
+        287
+      ],
+      [
+        15.23,
+        255
+      ],
+      [
+        13.77,
+        150
+      ],
+      [
+        11.9,
+        19
+      ],
+      [
+        11.05,
+        4
+      ],
+      [
+        10.76,
+        4
+      ],
+      [
+        9.68,
+        3
+      ],
+      [
+        9.39,
+        2
+      ]
+    ],
+    "fade": [
+      12,
+      -1.7,
+      3.3,
+      14.3
+    ]
+  },
+  "2026": {
+    "miles": 2688,
+    "hours": 411,
+    "best": [
+      [
+        16.04,
+        209
+      ],
+      [
+        15.35,
+        178
+      ],
+      [
+        14.14,
+        118
+      ],
+      [
+        13.14,
+        21
+      ],
+      [
+        12.0,
+        2
+      ],
+      [
+        11.79,
+        1
+      ],
+      [
+        10.44,
+        1
+      ],
+      [
+        9.59,
+        1
+      ]
+    ],
+    "fade": [
+      6,
+      7.9,
+      12.3,
+      21.9
+    ]
+  }
+}
+;
+const labels=['1 mi','5 km','10 km','Half','Marathon','50 km','50 mi','100 km'],teal='#146c68'
+function group(id,fn,start){
+ const buttons=Array.from($(id).children)
+ buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(c=>c.setAttribute('aria-pressed',b===c));fn(i)})
+ buttons[start].click()
+}
+function view(f){
+ $('past').hidden=f;$('future').hidden=!f
+ $('history').setAttribute('aria-pressed',!f);$('pairsView').setAttribute('aria-pressed',f)
+ if(!f)trend()
+}
+$('history').onclick=()=>view(false);$('pairsView').onclick=()=>view(true)
+group('histTabs',i=>{['speed','heart','late'].forEach((id,j)=>$(id).hidden=i!==j);if(i===1)trend()},0)
+view(false)
+let pathChart=txt(42,22,'km/h',15,ink,'start')+txt(550,22,'● 2025',16,teal)+txt(650,22,'● 2026',16,pink)
+const px=i=>63+i*88,py=v=>285-(v-8)*27
+for(let v=8;v<=16;v+=2)pathChart+=line(40,py(v),706,py(v))+txt(20,py(v)+5,v)
+labels.forEach((s,i)=>{pathChart+=txt(px(i),311,s,14);$('distance').add(new Option(s,i))})
+for(let yr of [2025,2026]){
+ let c=yr===2025?teal:pink
+ years[yr].best.forEach(([v,n],i)=>{
+ if(i)pathChart+=line(px(i-1),py(years[yr].best[i-1][0]),px(i),py(v),c,2)
+ pathChart+=dot(px(i),py(v),4,c)
+ })
+}
+function selectDistance(){
+ let i=+$('distance').value,[v,n]=years[2025].best[i],[u,m]=years[2026].best[i]
+ set('profile',svg(720,328,line(px(i),36,px(i),287,'#f6e6ec',32)+pathChart,'Annual best GPS speeds by distance'))
+ set('readout',labels[i]+' · <b>'+pct(100*(u/v-1))+'</b> speed<br>2025 &nbsp; '+v.toFixed(2)+' km/h · '+n+' runs<br>2026 &nbsp; '+u.toFixed(2)+' km/h · '+m+(m===1?' run':' runs'))
+}
+$('distance').value=2;$('distance').onchange=selectDistance;selectDistance()
+set('annual','<tr><th>Distance</th><th>2025 km/h (n)</th><th>2026 km/h (n)</th></tr>'+labels.map((l,i)=>'<tr><td>'+l+'</td>'+[2025,2026].map(y=>'<td>'+years[y].best[i][0].toFixed(2)+' ('+years[y].best[i][1]+')</td>').join('')+'</tr>').join(''))
+const fx=v=>170+v*18
+let bars=''
+for(let v=-5;v<=25;v+=5)bars+=line(fx(v),25,fx(v),145,v? '#ddd':ink)+txt(fx(v),167,v+'%')
+;[2025,2026].forEach((yr,i)=>{let [n,l,m,h]=years[yr].fade,y=56+62*i,c=i?pink:teal
+bars+=txt(33,y+5,yr,16)+line(fx(l),y,fx(h),y,c,4)+dot(fx(m),y,7,c)+txt(fx(m),y-15,m+'%',16,c)})
+set('fade',svg(680,185,bars,'Median slowdown and interquartile ranges'))
+const fixtures=[[12.1,72,144,17.4],[11.8,69,158,18.3],[12.2,74,119,17.2],[11.9,67,102,16.9],[12.3,78,184,18.2],[12,73,165,17.6],[12.1,75,176,18.4],[11.7,68,130,16.8]]
+const samples=Object.keys(inventory).map((id,i)=>{
+ let [v,r,k,e]=fixtures[i],w=wear[id].flat().reduce((a,b)=>a+b,0)/36*100
+ return {id,v,r,k,e,w,c:i<4?teal:i<7?pink:'#89541f',ref:i<4?[12,76]:i<7?[12.2,79]:[11.9,74]}
+}).sort((a,b)=>a.w-b.w)
+samples.forEach(s=>$('pick').add(new Option(s.id,s.id)))
+const questions=['Does visible wear predict speed?','Does the foam still return energy?','How closely does the system follow the model?','What changes first?']
+const methods=['Compare treadmill speed at a controlled heart rate against visible abrasion. Each point represents one pair.','Energy return = 100 × unloading work / loading work. Compare this with outsole grades to test whether visible and mechanical deterioration track together.','The grey line holds leg stiffness at 20 kN/m. Points illustrate independent system measurements against the passive series prediction.','Pairs are ordered by abrasion, left to right. Condition is 100 minus the wear index. Energy return and speed are percentages of hypothetical unworn same-model values. Select the measures to overlay.']
+const limits=['Heart-rate drift and day-to-day variation may mask small differences.','Foam composition and test conditions matter. Vertical stiffness and energy return measure different properties.','Deviation could reflect measurement error, model simplifications or biological regulation. It cannot establish compensation.','These scores have different meanings. Equal percentages do not imply equal functional loss. The soles are illustrations.']
+let mode=3
+function draw(){
+ let p='',s=samples.find(a=>a.id===$('pick').value)
+ if(mode===3){
+ const y=v=>300-v*2.45
+ for(let v=0;v<=100;v+=20)p+=line(43,y(v),699,y(v))+txt(21,y(v)+4,v+'%',12)
+ samples.forEach((a,i)=>{
+ let x=81+i*82
+ if(a===s)p+='<rect x="'+(x-33)+'" y="27" width="66" height="369" fill="#efece4" opacity=".65"/>'
+ p+='<g transform="translate('+(x-13)+' 310) scale(.26)">'+sole('sample'+i,false,wear[a.id][0])+'</g>'+txt(x,392,a.id,13)
+ ;[100-a.w,100*a.r/a.ref[1],100*a.v/a.ref[0]].forEach((v,j)=>{if($('metric'+j).checked)p+=dot(x+(j-1)*12,y(v),5,['#89541f',teal,pink][j])})
+ })
+ p+=txt(365,420,'Less visible wear     →     More visible wear',15)
+ }else{
+ let [lo,hi]=[[11.5,12.5],[60,80],[15,20]][mode],x=v=>60+600*(mode===2?(v-80)/120:v/100),y=v=>280-230*(v-lo)/(hi-lo)
+ for(let j=0;j<=5;j++){
+ let v=lo+(hi-lo)*j/5
+ p+=line(60,y(v),660,y(v))+txt(35,y(v)+5,+v.toFixed(1))+txt(60+j*120,304,mode===2?80+j*24:j*20)
+ }
+ p+=txt(60,22,['Speed (km/h)','Energy return (%)','System stiffness (kN/m)'][mode],15,ink,'start')+txt(360,338,mode===2?'Shoe stiffness (kN/m)':'Visible wear index',15)
+ if(mode===2)for(let k=80;k<200;k++)p+=line(x(k),y(effective(20,k)),x(k+1),y(effective(20,k+1)),gray,2)
+ for(let a of [...samples.filter(a=>a!==s),s])p+=dot(x(mode===2?a.k:a.w),y([a.v,a.r,a.e][mode]),a===s?8:5,a.c,a===s?ink:'white')
+ }
+ set('shoegraph',svg(720,mode===3?434:355,p,'Synthetic illustration. Choose a pair for numbers.'))
+ set('inspect','<b>Demo · '+s.id+'</b> · Wear '+s.w.toFixed(1)+'/100 · '+s.v+' km/h · '+s.r+'% energy return · Shoe '+s.k+' kN/m · System '+s.e+' kN/m')
+}
+$('pick').onchange=draw
+group('options',i=>{
+ mode=i;set('question',questions[i]);set('method',methods[i]);set('caution',limits[i])
+ set('key',i===3?['Condition','Energy return','Speed'].map((l,j)=>'<label style="color:'+['#89541f',teal,pink][j]+'"><input id="metric'+j+'" type="checkbox" checked> '+l+'</label>').join(''):'<b style="color:#146c68">● Nimbus 25</b> &nbsp; <b style="color:#bf1757">● Nimbus 26</b> &nbsp; <b style="color:#89541f">● Cumulus 26</b>')
+ $('key').onchange=draw;draw()
+},3)
+
+group('switcher',i=>{document.querySelectorAll('.panelview').forEach((p,j)=>p.hidden=i!==j);trend()},0)
+function estimate(){
+ const total=+$('pool').value,w=+$('weight').value
+ if(total<1||total>50000){set('mchart','Enter a total from 1 to 50,000.');return}
+ let seed=2026
+ const rand=()=>((seed=seed*16807%2147483647)/2147483647)
+ const dist=samples.map(()=>[])
+ for(let j=0;j<5000;j++){
+ let scores=samples.map(a=>Math.pow(a.w+10,w)*Math.exp(.45*Math.sqrt(-2*Math.log(rand()))*Math.cos(2*Math.PI*rand())))
+ let sum=scores.reduce((a,b)=>a+b)
+ scores.forEach((v,k)=>dist[k].push(total*v/sum))
+ }
+ dist.forEach(d=>d.sort((a,b)=>a-b))
+ let max=Math.max(320,...dist.map(d=>d[4500])),pos=x=>100*x/max
+ set('mchart','<div class="mrow">Pair<div></div><strong>Miles</strong><strong>&gt;300</strong></div>'+dist.map((d,k)=>{
+ let n=d.filter(x=>x>300).length
+ return '<div class="mrow">'+samples[k].id+'<div><b style="left:'+pos(d[500])+'%;width:'+pos(d[4500]-d[500])+'%"></b><em style="left:'+pos(300)+'%"></em><i style="left:'+pos(d[2500])+'%"></i></div><strong>'+Math.round(d[2500])+'</strong>'+Math.round(n/50)+'%</div>'
+ }).join(''))
+}
+$('pool').oninput=$('weight').onchange=estimate;estimate()
+</script></body></html>
