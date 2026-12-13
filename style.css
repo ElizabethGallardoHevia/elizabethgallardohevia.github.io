@@ -14,13 +14,11 @@ nav [aria-current]{text-decoration:underline;text-decoration-color:var(--pink);t
 @media(max-width:780px){.intro,.papers>div,.story article{display:block}.intro,.papers,.story{padding:38px 6vw}.intro h1{font-size:15vw}.intro img,.story article img{margin-top:24px}.papers>div{padding:32px 0}.papers small{display:block;margin-bottom:18px}.papers h2{margin:36px 0}.story article{padding:30px 0}nav{gap:16px}}
 .crimson{color:#a41034;font-weight:700}
 .academic .intro{padding-bottom:4vw}
-.affiliations{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5vw;text-align:center;padding:1vw 5vw 5vw;font-size:clamp(13px,1.05vw,17px);color:#545650;line-height:1.45}
-.affiliations div{display:flex;align-items:center;flex-direction:column}
-.affiliations img{height:105px;width:166px;max-width:100%;object-fit:contain;margin-bottom:18px}
-.affiliations div:nth-child(2) img{width:124px}
-.affiliations div:nth-child(3) img{width:88px}
-.affiliations div:nth-child(4) img{width:34px}
-.affiliations strong{display:block;font-size:1.1em;margin-bottom:3px}
-.affiliations strong:not(.crimson){color:#191916}
-@media(max-width:950px){.affiliations{grid-template-columns:1fr 1fr;gap:24px 12px;padding:0 5vw 44px}.affiliations img{margin-bottom:10px;height:86px;width:137px}.affiliations div:nth-child(2) img{width:100px}.affiliations div:nth-child(3) img{width:74px}.affiliations div:nth-child(4) img{width:28px}}
+ .academic{--pink:#a41034}
+.papers>div:first-child{align-items:start}
+.papers .degree img{width:clamp(110px,10vw,148px);height:auto;margin-bottom:16px}
+.papers .degree strong{font:700 clamp(16px,1.4vw,22px) Georgia,serif}
+.papers .degree p{margin:4px 0 0;font-size:14px;color:#55564f}
+.papers small{display:block;margin-bottom:14px}
+@media(max-width:780px){.academic .intro{padding-bottom:38px}.papers .degree{display:flex;align-items:center;gap:16px;margin-bottom:32px}.papers .degree img{width:92px;margin:0}.papers .degree p{font-size:13px}}
 @media(min-width:801px) and (max-width:1090px){.hero p{font-size:16px}.hero h1{margin:14px 0}}
